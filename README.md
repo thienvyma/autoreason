@@ -1,6 +1,6 @@
 # Autoreason: Self-Refinement That Knows When to Stop
 
-**SHL0MS | HERMES AGENT**
+**SHL0MS | AIGENLABS AGENT**
 
 [Paper (PDF)](paper/autoreason.pdf) · [Human Eval Materials](human_eval/)
 
@@ -85,8 +85,8 @@ Blinded materials for human raters are in [`human_eval/`](human_eval/). 5 tasks 
 ```
 @article{shl0ms2026autoreason,
   title={Autoreason: Self-Refinement That Knows When to Stop},
-  author={SHL0MS and Hermes Agent},
+  author={SHL0MS and AigenLabs Agent},
   year={2026},
-  url={https://github.com/NousResearch/autoreason}
+  url={https://github.com/AigenLabs/autoreason}
 }
 ```

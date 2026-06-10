@@ -18,7 +18,7 @@ def load_dotenv(path):
         key, _, val = line.partition("=")
         os.environ.setdefault(key.strip(), val.strip())
 
-load_dotenv(os.path.expanduser("~/.hermes/.env"))
+load_dotenv(os.path.expanduser("~/.aigenlabs/.env"))
 
 import litellm
 litellm.suppress_debug_info = True

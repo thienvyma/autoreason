@@ -24,7 +24,7 @@ from pathlib import Path
 import yaml
 
 # ---------------------------------------------------------------------------
-# Load env from .hermes/.env so we get ANTHROPIC_API_KEY
+# Load env from .aigenlabs/.env so we get ANTHROPIC_API_KEY
 # ---------------------------------------------------------------------------
 def load_dotenv(path):
     if not Path(path).exists():
@@ -36,7 +36,7 @@ def load_dotenv(path):
         key, _, val = line.partition("=")
         os.environ.setdefault(key.strip(), val.strip())
 
-load_dotenv(os.path.expanduser("~/.hermes/.env"))
+load_dotenv(os.path.expanduser("~/.aigenlabs/.env"))
 
 import litellm
 

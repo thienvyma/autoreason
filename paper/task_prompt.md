@@ -1,4 +1,4 @@
-Write a 2-page research paper (two-column, ~3000 words) titled "Autoreason: Autoresearch for Subjective Domains" for Nous Research.
+Write a 2-page research paper (two-column, ~3000 words) titled "Autoreason: Autoresearch for Subjective Domains" for AigenLabs.
 
 The paper introduces autoreason, a method for iterative LLM refinement that constructs a subjective fitness function through independent blind evaluation. It extends Karpathy's autoresearch paradigm to domains where no objective metric exists.
 
